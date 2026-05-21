@@ -1,0 +1,9 @@
+venv/
+__pycache__/
+.DS_Store
+.ipynb_checkpoints/
+
+models/
+outputs/
+
+*.pyc
